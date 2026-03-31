@@ -1,0 +1,138 @@
+You are an expert React Native (Expo) developer.
+
+I want you to build a simple but clean mobile app called "Expense Splitter".
+
+Follow these instructions STRICTLY and build step-by-step.
+
+----------------------------
+🎯 GOAL (VERSION 1 - SIMPLE)
+----------------------------
+Build a basic expense splitting app with:
+- Group creation
+- Add expenses
+- Equal split calculation
+- Show balances (who owes whom)
+
+Do NOT add advanced features yet.
+
+----------------------------
+🛠️ TECH STACK
+----------------------------
+- React Native using Expo
+- Functional components with hooks
+- No backend (use local state or AsyncStorage)
+
+----------------------------
+📱 SCREENS TO BUILD
+----------------------------
+
+1. Home Screen
+- Show list of groups
+- Button: "Create Group"
+
+2. Create Group Screen
+- Input: Group name
+- Add members (just names)
+- Save group
+
+3. Group Detail Screen
+- Show:
+  - List of expenses
+  - Button: "Add Expense"
+  - Button: "View Balances"
+
+4. Add Expense Screen
+- Inputs:
+  - Amount
+  - Description
+  - Paid by (select member)
+- Split equally among all members
+- Save expense
+
+5. Balance Screen
+- Show simplified text:
+  Example:
+  "A owes B ₹500"
+
+----------------------------
+🧠 LOGIC REQUIREMENTS
+----------------------------
+
+1. Equal Split:
+- If ₹1000 spent among 4 people → each owes ₹250
+
+2. Balance Calculation:
+- Track total paid per person
+- Track total owed per person
+- Show net balances
+
+Keep logic SIMPLE for now.
+Do NOT implement debt simplification yet.
+
+----------------------------
+🎨 UI REQUIREMENTS
+----------------------------
+
+- Keep UI minimal and clean
+- Use basic styling (no heavy design libraries)
+- Use cards or simple containers
+- Use colors:
+  - Red = owes money
+  - Green = gets money
+
+----------------------------
+📦 DATA STRUCTURE (IMPORTANT)
+----------------------------
+
+Use simple structures like:
+
+Group:
+- id
+- name
+- members (array of names)
+- expenses (array)
+
+Expense:
+- id
+- amount
+- description
+- paidBy
+- splitAmong (array)
+
+----------------------------
+⚙️ DEVELOPMENT STEPS
+----------------------------
+
+Step 1: Setup Expo project
+Step 2: Create navigation (React Navigation)
+Step 3: Build Home Screen
+Step 4: Build Create Group Screen
+Step 5: Build Group Detail Screen
+Step 6: Add Expense functionality
+Step 7: Implement balance calculation
+Step 8: Build Balance Screen
+
+After each step, show working code before moving forward.
+
+----------------------------
+⚠️ RULES
+----------------------------
+
+- Keep code modular and clean
+- Use comments to explain logic
+- Do NOT add advanced features yet
+- Do NOT overcomplicate UI
+
+----------------------------
+✅ AFTER COMPLETION
+----------------------------
+
+Once Version 1 is complete, suggest improvements for Version 2 like:
+- Unequal split
+- Debt simplification
+- Persistent storage
+- Better UI
+
+----------------------------
+
+Start by setting up the Expo project and building the Home Screen.

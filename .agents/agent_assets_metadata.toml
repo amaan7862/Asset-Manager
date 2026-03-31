@@ -1,0 +1,14 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "CubXYct9qYWfXUtya8_eI"
+uri = "file://artifacts/expense-splitter/assets/images/icon.png"
+type = "image"
+title = "expense splitter app icon"
+
+[[generated]]
+id = "_jJgSg-FbtTnc3kuXCPl9"
+uri = "file://artifacts/expense-splitter/assets/images/splash-icon.png"
+type = "image"
+title = "expense splitter splash icon"
